@@ -2165,7 +2165,7 @@
   "date": "1678",
   "theme": "Entrée en scène de Mlle de Chartres",
   "page": "Partie I",
-  "tags": "roman, favoris",
+  "tags": "roman",
   "text": "Il parut alors une beauté à la cour, qui attira les yeux de tout le monde […]",
   "note": "",
   "added": 1796507769743
@@ -2191,7 +2191,7 @@
   "date": "1678",
   "theme": "Réplique de Mme de Clèves à son mari",
   "page": "Partie III",
-  "tags": "roman, favoris",
+  "tags": "roman",
   "text": "L’aveu que je vous ai fait n’a pas été par faiblesse, et il faut plus de courage pour avouer cette vérité que pour entreprendre de la cacher.",
   "note": "",
   "added": 1796507769741
@@ -3569,8 +3569,8 @@
   "date": "1805",
   "theme": "Inceste et non-dit",
   "page": "¶10, séquence « Château, Amélie, cloche » (numérotation de la fiche, éd. Flammarion, Berchet)",
-  "tags": "favoris",
-  "text": "O illusions de l’enfance et de la patrie, ne perdez-vous jamais vos douceurs ?",
+  "tags": "inceste, nature, temps et mémoire, famille",
+  "text": "« Timide et contraint devant mon père, je ne trouvais l’aise et le contentement qu’auprès de ma sœur Amélie. Une douce conformité d’humeur et de goûts m’unissait étroitement à cette sœur ; elle était un peu plus âgée que moi. Nous aimions à gravir les coteaux ensemble, à voguer sur le lac, à parcourir les bois à la chute des feuilles : promenades dont le souvenir remplit encore mon âme de délices. O illusions de l’enfance et de la patrie, ne perdez-vous jamais vos douceurs ?",
   "note": "",
   "added": 1796508428443
  },
@@ -3622,7 +3622,7 @@
   "theme": "Autobiographie et fiction",
   "page": "¶14, séquence « Mort du père » (numérotation de la fiche, éd. Flammarion, Berchet)",
   "tags": "autobiographie, temps et mémoire, mort, famille",
-  "text": "J’appris à connaître la mort sur les lèvres de celui qui m’avait donné la vie. Cette impression fut grande ; elle dure encore. C’est la première fois que l’immortalité de l’âme s’est présentée clairement à mes yeux.",
+  "text": "« Cependant mon père fut atteint d’une maladie qui le conduisit en peu de jours au tombeau. Il expira dans mes bras. J’appris à connaître la mort sur les lèvres de celui qui m’avait donné la vie. Cette impression fut grande ; elle dure encore. C’est la première fois que l’immortalité de l’âme s’est présentée clairement à mes yeux. Je ne pus croire que ce corps inanimé était en moi l’auteur de la pensée : je sentis qu’elle me devait venir d’une autre source ; et dans une sainte douleur qui approchait de la joie, j’espérai me rejoindre un jour à l’esprit de mon père.",
   "note": "",
   "added": 1796508428439
  },
@@ -5915,16 +5915,16 @@
   "added": 1797190041444
  },
  {
-  "text": "Je ne cherchais qu'une vertu et je trouve logé chez toi un essaim de vertus",
-  "oeuvre": "Ménon",
-  "auteur": "Platon",
-  "matiere": "Histoire",
+  "text": "Cette horreur pour manger avec les domestiques n’était pas naturelle à Julien, il eût fait pour arriver à la fortune des choses bien autrement pénibles. Il puisait cette répugnance dans les Confessions de Rousseau. C’était le seul livre à l’aide duquel son imagination se figurait le monde. Le recueil des bulletins de la grande-armée et le Mémorial de Sainte-Hélène complétaient son Coran.",
+  "oeuvre": "Le rouge et le noir",
+  "auteur": "Stendhal",
+  "matiere": "Français / Littérature",
   "theme": "",
   "date": "",
-  "page": "(72a-b)",
-  "tags": "",
+  "page": "Livre 1 chapitre 5",
+  "tags": "Meta, favoris",
   "note": "",
-  "id": "c1797280237144gfds",
-  "added": 1797280237144
+  "id": "c1797520385732vjfa",
+  "added": 1797520385732
  }
 ]
